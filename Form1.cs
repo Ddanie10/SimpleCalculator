@@ -25,6 +25,30 @@ namespace SimpleCalculator
             }
         }
 
+        private void ButtonMultiply_Click(object sender, EventArgs e)
+        {
+            if (ValidateInputs(out decimal num1, out decimal num2))
+            {
+                decimal result = num1 * num2;
+                labelResultValue.Text = result.ToString();
+            }
+        }
+
+        private void ButtonDivide_Click(object sender, EventArgs e)
+        {
+            if (ValidateInputs(out decimal num1, out decimal num2))
+            {
+                if (num2 == 0)
+                {
+                    MessageBox.Show("Cannot divide by zero.", "Math Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
+
+                decimal result = num1 / num2;
+                labelResultValue.Text = result.ToString();
+            }
+        }
+
         private bool ValidateInputs(out decimal num1, out decimal num2)
         {
             num1 = 0;

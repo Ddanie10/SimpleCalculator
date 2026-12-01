@@ -35,6 +35,8 @@
             this.textBoxNum2 = new System.Windows.Forms.TextBox();
             this.buttonAdd = new System.Windows.Forms.Button();
             this.buttonSubtract = new System.Windows.Forms.Button();
+            this.buttonMultiply = new System.Windows.Forms.Button();
+            this.buttonDivide = new System.Windows.Forms.Button();
             this.labelResult = new System.Windows.Forms.Label();
             this.labelResultValue = new System.Windows.Forms.Label();
             this.SuspendLayout();
@@ -85,9 +87,27 @@
             this.buttonSubtract.UseVisualStyleBackColor = true;
             this.buttonSubtract.Click += new System.EventHandler(this.ButtonSubtract_Click);
             
+            // buttonMultiply
+            this.buttonMultiply.Location = new System.Drawing.Point(120, 130);
+            this.buttonMultiply.Name = "buttonMultiply";
+            this.buttonMultiply.Size = new System.Drawing.Size(75, 23);
+            this.buttonMultiply.TabIndex = 8;
+            this.buttonMultiply.Text = "Multiply";
+            this.buttonMultiply.UseVisualStyleBackColor = true;
+            this.buttonMultiply.Click += new System.EventHandler(this.ButtonMultiply_Click);
+            
+            // buttonDivide
+            this.buttonDivide.Location = new System.Drawing.Point(195, 130);
+            this.buttonDivide.Name = "buttonDivide";
+            this.buttonDivide.Size = new System.Drawing.Size(75, 23);
+            this.buttonDivide.TabIndex = 9;
+            this.buttonDivide.Text = "Divide";
+            this.buttonDivide.UseVisualStyleBackColor = true;
+            this.buttonDivide.Click += new System.EventHandler(this.ButtonDivide_Click);
+            
             // labelResult
             this.labelResult.AutoSize = true;
-            this.labelResult.Location = new System.Drawing.Point(20, 150);
+            this.labelResult.Location = new System.Drawing.Point(20, 180);
             this.labelResult.Name = "labelResult";
             this.labelResult.Size = new System.Drawing.Size(45, 15);
             this.labelResult.TabIndex = 6;
@@ -95,7 +115,7 @@
             
             // labelResultValue
             this.labelResultValue.AutoSize = true;
-            this.labelResultValue.Location = new System.Drawing.Point(120, 150);
+            this.labelResultValue.Location = new System.Drawing.Point(120, 180);
             this.labelResultValue.Name = "labelResultValue";
             this.labelResultValue.Size = new System.Drawing.Size(13, 15);
             this.labelResultValue.TabIndex = 7;
@@ -104,9 +124,11 @@
             // Form1
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(300, 200);
+            this.ClientSize = new System.Drawing.Size(300, 230);
             this.Controls.Add(this.labelResultValue);
             this.Controls.Add(this.labelResult);
+            this.Controls.Add(this.buttonDivide);
+            this.Controls.Add(this.buttonMultiply);
             this.Controls.Add(this.buttonSubtract);
             this.Controls.Add(this.buttonAdd);
             this.Controls.Add(this.textBoxNum2);
@@ -127,6 +149,8 @@
         private System.Windows.Forms.TextBox textBoxNum2;
         private System.Windows.Forms.Button buttonAdd;
         private System.Windows.Forms.Button buttonSubtract;
+        private System.Windows.Forms.Button buttonMultiply;
+        private System.Windows.Forms.Button buttonDivide;
         private System.Windows.Forms.Label labelResult;
         private System.Windows.Forms.Label labelResultValue;
     }
